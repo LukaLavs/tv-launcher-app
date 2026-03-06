@@ -8,4 +8,8 @@ A lightweight **Android TV launcher** that **boots directly into a target app** 
 
 **Build** APK with Android Studio (or similar); **sideload** with ADB; and **set as default**.
 
-**Note:** Ensure the target application (here: SmartTube) is pre-installed on the device with the matching package name.
+
+**Note 1.:** Prebuilded APK is avalible in Releases section.
+
+**Note 2:** Ensure the target application (here: SmartTube) is pre-installed on the device with the matching package name.
+
